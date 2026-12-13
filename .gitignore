@@ -1,4 +1,4 @@
-# ---------- 系统 / 编辑器 ----------
+# ---------- OS / editors ----------
 .DS_Store
 Thumbs.db
 desktop.ini
@@ -8,7 +8,7 @@ desktop.ini
 .vscode/
 *.code-workspace
 
-# ---------- C++ / CMake 构建产物 ----------
+# ---------- C++ / CMake build output ----------
 build/
 build-*/
 out/
@@ -25,7 +25,7 @@ compile_commands.json
 .ninja_log
 CMakeUserPresets.json
 
-# 编译中间产物 / 可执行文件 / 库
+# Object files / executables / libraries
 *.o
 *.obj
 *.lo
@@ -54,7 +54,7 @@ conanbuildinfo.*
 conaninfo.txt
 graph_info.json
 
-# ---------- Node.js / Vite 前端 ----------
+# ---------- Node.js / Vite frontend ----------
 node_modules/
 .pnpm-store/
 dist/
@@ -68,24 +68,24 @@ pnpm-debug.log*
 logs/
 *.log
 
-# 构建缓存
+# Build caches
 .vite/
 .cache/
 .turbo/
 .eslintcache
 .tsbuildinfo
 
-# ---------- 数据与模型产出 ----------
-# MNIST 数据集（IDX 文件），体积大，不入库
+# ---------- Datasets and model artifacts ----------
+# MNIST dataset (IDX files), too large to track
 data/
 *.idx
 *.idx.gz
 *.gz
-# 训练产出的权重，按需保留：默认忽略，需要归档时用 git add -f
+# Trained weights: ignored by default; use `git add -f` to archive a specific version
 models/*.bin
 *.bin
 
-# ---------- 环境与密钥 ----------
+# ---------- Environment and secrets ----------
 .env
 .env.*
 !.env.example
